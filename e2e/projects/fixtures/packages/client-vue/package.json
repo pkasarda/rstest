@@ -15,7 +15,7 @@
     "@rsbuild/plugin-vue": "^1.2.8",
     "@rstest/core": "workspace:*",
     "@vue/compiler-dom": "^3.5.34",
-    "@vue/server-renderer": "^3.5.34",
+    "@vue/server-renderer": "^3.5.42",
     "@vue/test-utils": "^2.4.10"
   }
 }
