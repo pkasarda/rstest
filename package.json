@@ -20,7 +20,7 @@
     "typecheck": "pnpm --filter \"!@examples/*\" run typecheck"
   },
   "devDependencies": {
-    "@rsdoctor/rspack-plugin": "^1.5.11",
+    "@rsdoctor/rspack-plugin": "^1.5.16",
     "@rslint/core": "^0.5.3",
     "@rstest/core": "workspace:*",
     "@types/node": "^22.16.5",
